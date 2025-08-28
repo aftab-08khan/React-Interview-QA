@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "question": "Why do we use React?",
+    "answer": "React is used to build fast, scalable, and dynamic user interfaces for web applications. It uses a component-based architecture, Virtual DOM for performance optimization, and a unidirectional data flow which makes state management easier."
+  },
+  {
+    "id": 2,
+    "question": "What are class components and function components in React?",
+    "answer": "Class components are ES6 classes that extend React.Component and have lifecycle methods. Function components are simpler, written as functions, and can use hooks like useState and useEffect for state and lifecycle management."
+  },
+  {
+    "id": 3,
+    "question": "What are Higher-Order Components (HOC) in React?",
+    "answer": "HOCs are functions that take a component and return a new component with additional props or behavior. They are often used for cross-cutting concerns like authentication or theming."
+  },
+  {
+    "id": 4,
+    "question": "What are React Hooks?",
+    "answer": "Hooks are functions that let you use React features like state and lifecycle without writing class components. Examples include useState, useEffect, useContext, useMemo, and useCallback."
+  },
+  {
+    "id": 5,
+    "question": "What is the difference between useState and props?",
+    "answer": "useState manages local state inside a component, while props are used to pass data from a parent to a child component and are read-only."
+  },
+  {
+    "id": 6,
+    "question": "How is routing handled in React?",
+    "answer": "Routing is typically handled using the React Router library, which provides components like BrowserRouter, Route, Link, and Switch to manage navigation and rendering based on URL paths."
+  },
+  {
+    "id": 7,
+    "question": "How do you render a list in React?",
+    "answer": "You can use the map() method to iterate over an array and return JSX elements for each item. Each element should have a unique 'key' prop for better performance."
+  },
+  {
+    "id": 8,
+    "question": "Why do we use the key attribute when rendering lists?",
+    "answer": "The key attribute helps React identify which elements have changed, been added, or removed. This improves rendering performance by minimizing DOM updates."
+  },
+  {
+    "id": 9,
+    "question": "What is Vite and how is it different from Webpack?",
+    "answer": "Vite is a modern build tool that provides faster development with native ES modules and Hot Module Replacement (HMR). It is much faster than Webpack because it uses esbuild for bundling in development."
+  },
+  {
+    "id": 10,
+    "question": "What is Git and GitHub? What is the difference between them?",
+    "answer": "Git is a version control system for tracking changes in source code. GitHub is a cloud-based platform for hosting Git repositories and collaborating with other developers."
+  },
+  {
+    "id": 11,
+    "question": "How do you perform form validation in React?",
+    "answer": "Form validation can be done using controlled components and state management or by using libraries like Formik and Yup. It involves checking input values and updating error messages accordingly."
+  },
+  {
+    "id": 12,
+    "question": "What is Context API and how is it different from Redux?",
+    "answer": "Context API is a built-in feature in React to share data across components without prop drilling. Redux is a third-party library for predictable state management with advanced features like middleware and time travel debugging."
+  },
+  {
+    "id": 13,
+    "question": "What are optimization techniques in React?",
+    "answer": "Techniques include memoizing components using React.memo, using useCallback and useMemo hooks, code-splitting with React.lazy and Suspense, and avoiding unnecessary re-renders."
+  },
+  {
+    "id": 14,
+    "question": "What is useMemo and when should you use it?",
+    "answer": "useMemo memoizes expensive calculations so they don't re-run on every render unless dependencies change. It's used for performance optimization."
+  },
+  {
+    "id": 15,
+    "question": "What is useCallback and when should you use it?",
+    "answer": "useCallback memoizes functions to prevent them from being recreated on every render. It is useful when passing callbacks to child components that depend on reference equality."
+  },
+  {
+    "id": 16,
+    "question": "What is useRef and its use cases?",
+    "answer": "useRef creates a mutable object that persists across renders. It's used for accessing DOM elements directly or storing values that don’t trigger re-renders."
+  },
+  {
+    "id": 17,
+    "question": "What is React Virtualization and why is it used?",
+    "answer": "React Virtualization is a technique where only the visible items of a large list are rendered to the DOM for performance optimization. Libraries like react-window or react-virtualized implement this."
+  },
+  {
+    "id": 18,
+    "question": "What is the Virtual DOM in React?",
+    "answer": "The Virtual DOM is a lightweight copy of the real DOM. React updates the Virtual DOM first and then efficiently updates only the changed parts in the real DOM using a diffing algorithm."
+  },
+  {
+    "id": 19,
+    "question": "What is JSX and why do we use it?",
+    "answer": "JSX is a syntax extension that allows writing HTML-like code in JavaScript. It makes React components easier to write and understand by combining UI and logic in one place."
+  }
+]
